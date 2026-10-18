@@ -224,30 +224,13 @@
         "type": "indirect"
       }
     },
-    "nixpkgs_4": {
-      "locked": {
-        "lastModified": 1791487292,
-        "narHash": "sha256-tqM7xDEsaeK1p6VvRygeZ9LkQRpUUkbRT02BHv6hnTM=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "8edc0c72e3a38faf5434e40d1f19431125fe4b30",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixpkgs-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "fsel": "fsel",
         "home-manager": "home-manager",
         "mango": "mango",
         "nixpkgs": "nixpkgs_3",
-        "sops-nix": "sops-nix",
-        "wispr-flow-linux": "wispr-flow-linux"
+        "sops-nix": "sops-nix"
       }
     },
     "rust-analyzer-src": {
@@ -337,24 +320,6 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default-linux",
-        "type": "github"
-      }
-    },
-    "wispr-flow-linux": {
-      "inputs": {
-        "nixpkgs": "nixpkgs_4"
-      },
-      "locked": {
-        "lastModified": 1792214716,
-        "narHash": "sha256-JWaor+03wgAGqWb+VbJVaYh/Cg/hm5ZWnsXYJd9sL0w=",
-        "owner": "wispr-flow-linux",
-        "repo": "wispr-flow-linux",
-        "rev": "e29c7ca4639fa74c60d721e7a4490b711f07a909",
-        "type": "github"
-      },
-      "original": {
-        "owner": "wispr-flow-linux",
-        "repo": "wispr-flow-linux",
         "type": "github"
       }
     }
