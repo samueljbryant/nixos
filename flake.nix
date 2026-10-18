@@ -10,11 +10,6 @@
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # Unofficial Wispr Flow Linux port. Not following our nixpkgs: its
-    # derivation needs electron_42, which may not exist yet on the
-    # nixos-26.05 branch we pin above, and the upstream flake already locks
-    # a known-good nixpkgs-unstable for it.
-    wispr-flow-linux.url = "github:wispr-flow-linux/wispr-flow-linux";
     fsel.url = "github:Mjoyufull/fsel";
 
     # Window manager based on dwm, but for wayland
