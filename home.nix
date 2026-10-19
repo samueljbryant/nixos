@@ -31,6 +31,7 @@ let
     niri = "niri";
     waybar = "waybar";
     mango = "mango";
+    mangobar = "mangobar";
     tmux = "tmux";
     # starship reads ~/.config/starship.toml (a bare FILE, not a dir), so key
     # this by the filename — the map then symlinks that exact path.
@@ -249,18 +250,19 @@ in
   services.mangobar = {
     enable = true;
     systemdTarget = "mango.target";
-    settings = {
-      modules-left = [
-        "workspaces"
-        "layout"
-        "window"
-      ];
-      modules-right = [
-        "cpu"
-        "memory"
-        "clock#time"
-      ];
-    };
+    services.mangobar.configFile = "~/.config/mangobar/config.jsonc";
+    # settings = {
+    #   modules-left = [
+    #     "workspaces"
+    #     "layout"
+    #     "window"
+    #   ];
+    #   modules-right = [
+    #     "cpu"
+    #     "memory"
+    #     "clock#time"
+    #   ];
+    # };
   };
 
   # services.keyd.enable = true;
