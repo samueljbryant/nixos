@@ -77,6 +77,7 @@ in
     ./modules/neovim.nix
     ./modules/claude_code.nix
     # ./modules/wispr-flow.nix  # disabled: path input narHash mismatch, see flake.lock
+    inputs.mangobar.homeManagerModules.default
   ];
   home.username = "sam";
   home.homeDirectory = "/home/sam";
@@ -242,6 +243,23 @@ in
         border-color = "#f38ba8";
         default-timeout = 0;
       };
+    };
+  };
+
+  services.mangobar = {
+    enable = true;
+    systemdTarget = "mango.target";
+    settings = {
+      modules-left = [
+        "workspaces"
+        "layout"
+        "window"
+      ];
+      modules-right = [
+        "cpu"
+        "memory"
+        "clock#time"
+      ];
     };
   };
 
