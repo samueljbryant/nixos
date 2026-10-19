@@ -318,7 +318,7 @@ in
     # stays in tmpfs. It's git-ignored, so git ops can't lose it and `nrs`
     # always restores the link.
     templates."fbg-app-env" = {
-      path = "/home/sam/Development/work/fbg-cloud-server/.env";
+      path = "/home/sam/dev/fbg/fbg-cloud-server/.env";
       content = lib.concatMapStringsSep "\n" (k: "${k}=${config.sops.placeholder.${k}}") fbgAppKeys;
     };
 
