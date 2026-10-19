@@ -190,6 +190,8 @@ in
     slurp
     tmux
     swayimg
+    wbg
+    dwlb
 
     # audio
     # Wrap SuperCollider's entry-point binaries so they launch under pw-jack
