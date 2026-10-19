@@ -227,6 +227,9 @@ in
     openmw
     steam
 
+    # Rice
+    wmenu
+
   ];
 
   # Notifications
