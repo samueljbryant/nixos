@@ -250,7 +250,7 @@ in
   services.mangobar = {
     enable = true;
     systemdTarget = "mango.target";
-    configFile = "~/.config/mangobar/config.jsonc";
+    # configFile = "~/.config/mangobar/config.jsonc";
     # settings = {
     #   modules-left = [
     #     "workspaces"
