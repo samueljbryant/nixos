@@ -144,6 +144,26 @@
         "type": "github"
       }
     },
+    "mangobar": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792161466,
+        "narHash": "sha256-+/DKOdbwZli2WNHFXPOP5xXDKvNjRiXPz+wZDBNhNQg=",
+        "owner": "mangowm",
+        "repo": "mangobar",
+        "rev": "f543ddd3af0073a6cfaf17cda1b4926b8a27806c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mangowm",
+        "repo": "mangobar",
+        "type": "github"
+      }
+    },
     "naersk": {
       "inputs": {
         "fenix": "fenix",
@@ -229,6 +249,7 @@
         "fsel": "fsel",
         "home-manager": "home-manager",
         "mango": "mango",
+        "mangobar": "mangobar",
         "nixpkgs": "nixpkgs_3",
         "sops-nix": "sops-nix"
       }
