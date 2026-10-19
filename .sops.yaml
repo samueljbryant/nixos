@@ -4,7 +4,7 @@
 # (sops.age.keyFile in home.nix). To add another key: add its recipient here,
 # then `sops updatekeys secrets/*.yaml`.
 keys:
-  - &sam age1pgmfqxewvnd6x7jrph79h3fxg7khg2fzgmv2wfrz3ndmkqt05prqxv7435
+  - &sam age1flqn9jg084r9422h2rm5c9mq99xdfc55j6pdxt5jv73x89qav9js0jxz30
 creation_rules:
   - path_regex: secrets/[^/]+\.ya?ml$
     key_groups:
