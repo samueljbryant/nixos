@@ -4,15 +4,16 @@
 # import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/one_light.toml"]
 # import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/gruvbox_material_hard_dark.toml"]
 # import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/gruvbox_dark.toml"]
-import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/vesper.toml"]
-# import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/papercolor_dark.toml"]
+# import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/vesper.toml"]
+import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/kanagawa_dragon.toml"]
 # import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/tomorrow_night.toml"]
 
 [font]
-size = 20.0
+size = 16.0
 [font.normal]
-family = "UbuntuMono Nerd Font"
-# family = "ZedMono Nerd Font"
+# family = "UbuntuMono Nerd Font"
+family = "JetBrainsMono Nerd Font"
+# family = "Inconsolata Nerd Font Mono"
 # style = "Regular"
 
 [[keyboard.bindings]]

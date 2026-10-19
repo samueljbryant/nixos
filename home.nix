@@ -161,6 +161,7 @@ in
     age
     ssh-to-age
 
+    # actual utility
     ntfy-sh
     cron
     ripgrep
@@ -175,7 +176,11 @@ in
     proton-vpn-cli
     tealdeer
 
-    # niri
+    # "utility"
+    btop
+    fastfetch
+
+    # niri/mango
     fuzzel
     xwayland-satellite
     wl-clipboard
@@ -224,7 +229,7 @@ in
   services.mako = {
     enable = true;
     settings = {
-      font = "0xProto Nerd Font 11";
+      font = "JetBrainsMono Nerd Font";
       default-timeout = 5000;
       border-radius = 6;
       background-color = "#89b4fa";
@@ -251,24 +256,24 @@ in
   };
 
   # Idle management: lock after 5 min, screen off at 10 min, lock before sleep
-  services.swayidle = {
-    enable = true;
-    timeouts = [
-      {
-        timeout = 300;
-        command = "${pkgs.swaylock}/bin/swaylock -f";
-      }
-      {
-        timeout = 600;
-        command = "niri msg action power-off-monitors";
-        resumeCommand = "niri msg action power-on-monitors";
-      }
-    ];
-    events = {
-      before-sleep = "${pkgs.swaylock}/bin/swaylock -f";
-      lock = "${pkgs.swaylock}/bin/swaylock -f";
-    };
-  };
+  # services.swayidle = {
+  #   enable = true;
+  #   timeouts = [
+  #     {
+  #       timeout = 300;
+  #       command = "${pkgs.swaylock}/bin/swaylock -f";
+  #     }
+  #     {
+  #       timeout = 600;
+  #       command = "niri msg action power-off-monitors";
+  #       resumeCommand = "niri msg action power-on-monitors";
+  #     }
+  #   ];
+  #   events = {
+  #     before-sleep = "${pkgs.swaylock}/bin/swaylock -f";
+  #     lock = "${pkgs.swaylock}/bin/swaylock -f";
+  #   };
+  # };
 
   fonts.fontconfig.enable = true;
 

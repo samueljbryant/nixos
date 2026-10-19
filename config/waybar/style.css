@@ -27,8 +27,8 @@
 @define-color white-bright   #ffffff;
 
 * {
-  font-family: "UbuntuMono Nerd Font", monospace;
-  font-size: 24px;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 20px;
   min-height: 0;
 }
 

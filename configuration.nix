@@ -24,7 +24,7 @@
   nix.settings.auto-optimise-store = true;
 
   # Enable rest mode on this laptop
-  boot.resumeDevice = "/dev/vg/swap";
+  boot.resumeDevice = "/dev/disk/by-uuid/93d14b95-dfbe-4506-98c5-960399d985c1";
 
   networking.hostName = "nixos"; # Define your hostname.
 
