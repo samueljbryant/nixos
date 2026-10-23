@@ -24,6 +24,10 @@
             pkgs.clang-tools
             pkgs.lldb # provides lldb-dap, used by nvim-dap (see config/nvim/lua/plugins/dap.lua)
           ];
+          buildInputs = [
+            pkgs.libX11
+            pkgs.libXft
+          ];
           CGO_CFLAGS = "-O2";
         };
       }

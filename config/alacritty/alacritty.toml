@@ -6,7 +6,7 @@
 # import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/gruvbox_dark.toml"]
 # import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/vesper.toml"]
 import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/kanagawa_dragon.toml"]
-# import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/tomorrow_night.toml"]
+# import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/gruvbox_light.toml"]
 
 [font]
 size = 12.0
@@ -21,8 +21,3 @@ key = "Return"
 mods = "Shift"
 chars = "\u001B\r"
 
-# wispr-flow synths Ctrl+V (not Ctrl+Shift+V) to paste transcriptions
-[[keyboard.bindings]]
-key = "V"
-mods = "Control"
-action = "Paste"
