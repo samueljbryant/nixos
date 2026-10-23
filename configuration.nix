@@ -41,6 +41,12 @@
   # (write the virtual device) and `input` (read the physical keyboards) below.
   hardware.uinput.enable = true;
 
+  xdg.portal.wlr.enable = true;
+  xdg.portal.wlr.settings.screencast = {
+    chooser_type = "simple";
+    chooser_cmd = "${pkgs.slurp}/bin/slurp -f %o -or";
+  };
+
   # Gamer stuff
   hardware.graphics = {
     enable = true;
