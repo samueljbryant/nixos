@@ -297,16 +297,12 @@ in
   # out-of-store symlink trick: drop new *.yaml theme files in the source dir
   # and posting hot-reloads them; no rebuild needed.
   xdg.dataFile."posting/themes".source = create_symlink "${dotfiles}/posting-themes";
-  xdg.portal.wlr = {
-    enable = true;
-    settings = {
-      screencast = {
-        chooser_type = "simple";
-        chooser_cmd = "${pkgs.slurp}/bin/slurp -f %o -or";
-      };
-    };
-  };
 
+  xdg.portal.wlr.enable = true;
+  xdg.portal.wlr.settings.screencast = {
+    chooser_type = "simple";
+    chooser_cmd = "${pkgs.slurp}/bin/slurp -f %o -or";
+  };
   # ── Secrets (sops-nix) ──────────────────────────────────────────────────────
   # Everything lives encrypted in ./secrets/fbg.yaml, decrypted at activation with
   # the age key at ~/.config/sops/age/keys.txt (dedicated keypair; recipient in
