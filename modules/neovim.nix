@@ -3,6 +3,7 @@
 {
   # Install Neovim and dependencies
   home.packages = with pkgs; [
+    lua
     # Tools required for Telescope
     neovim
     fd
