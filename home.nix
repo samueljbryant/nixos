@@ -169,6 +169,7 @@ in
     # "utility"
     btop
     fastfetch
+    pi-coding-agent
 
     # niri/mango
     fuzzel

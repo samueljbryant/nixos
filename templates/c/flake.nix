@@ -27,6 +27,7 @@
           buildInputs = [
             pkgs.libX11
             pkgs.libXft
+            pkgs.raylib
           ];
           CGO_CFLAGS = "-O2";
         };
