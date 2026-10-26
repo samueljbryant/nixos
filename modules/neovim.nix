@@ -21,6 +21,9 @@
 
     # Needed for nvim-treesitter parser installs
     tree-sitter
+
+    # other stuff
+    luarocks
   ];
 
   home.sessionVariables = {
