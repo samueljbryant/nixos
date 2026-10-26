@@ -3,7 +3,7 @@
 {
   # Install Neovim and dependencies
   home.packages = with pkgs; [
-    lua
+    lua5_1
     # Tools required for Telescope
     neovim
     fd
@@ -24,7 +24,7 @@
     tree-sitter
 
     # other stuff
-    luarocks
+    lua51Packages.luarocks
   ];
 
   home.sessionVariables = {
