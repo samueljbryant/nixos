@@ -1,6 +1,7 @@
 require("nvchad.configs.lspconfig").defaults()
 
-local servers = { "basedpyright", "cssls", "ruff", "lua_ls", "ty", "clangd", "rust_analyzer", "bashls", "gopls",
+local servers = { "asm_lsp", "basedpyright", "cssls", "ruff", "lua_ls", "ty", "clangd", "rust_analyzer", "bashls",
+  "gopls",
   "texlab", "cmake-language-server", "ts_ls", "eslint", "ctags_ls", "sc_lsp", "nil_ls", "zls", "ols", "lem_ls",
 }
 local lspconfig = vim.lsp.config
