@@ -171,6 +171,7 @@ in
     btop
     fastfetch
     pi-coding-agent
+    uxn # May need its own flake...
 
     # niri/mango
     fuzzel
