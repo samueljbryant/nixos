@@ -172,6 +172,7 @@ in
     fastfetch
     pi-coding-agent
     uxn # May need its own flake...
+    jq
 
     # niri/mango
     fuzzel

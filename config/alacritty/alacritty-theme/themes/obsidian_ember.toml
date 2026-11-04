@@ -2,7 +2,7 @@
 
 [colors.primary]
 background =  '#1e1e1e'
-foreground =  '#484848'
+foreground =  '#565656'
 
 # Normal colors
 [colors.normal]
@@ -17,7 +17,7 @@ white   = '#d3d3d3'
 
 # Bright colors
 [colors.bright]
-black   = '#161616'
+black   = '#cd6316'
 red     = '#de878f'
 green   = '#76c793'
 yellow  = '#e0c247'

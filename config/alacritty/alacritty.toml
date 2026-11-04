@@ -2,9 +2,10 @@
 # import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/chocolate.toml"]
 # import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/gruvbox_dark.toml"]
 # import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/vesper.toml"]
-# import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/kanagawa_dragon.toml"]
-# import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/gruvbox_light.toml"]
-import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/rose_pine_dawn.toml"]
+import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/kanagawa_dragon.toml"]
+# import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/catppuccin.toml"]
+# import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/rose_pine_dawn.toml"]
+# import = ["~/nixos_dotfiles/config/alacritty/alacritty-theme/themes/tomorrow_night.toml"]
 
 [font]
 size = 12.0
