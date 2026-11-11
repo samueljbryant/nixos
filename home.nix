@@ -144,7 +144,6 @@ in
   };
 
   home.packages = with pkgs; [
-    google-chrome
 
     # AWS
     awscli2

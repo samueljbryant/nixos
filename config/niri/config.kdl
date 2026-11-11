@@ -73,7 +73,7 @@ layout {
 }
 
 animations {
-  off
+  // off
 }
 
 // Run legacy X11 apps: niri starts xwayland-satellite and sets DISPLAY for us.
