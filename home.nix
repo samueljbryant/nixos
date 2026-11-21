@@ -175,6 +175,7 @@ in
     pi-coding-agent
     uxn # May need its own flake...
     jq
+    love
 
     # niri/mango
     fuzzel
