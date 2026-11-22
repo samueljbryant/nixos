@@ -221,6 +221,7 @@ in
     # Games
     openmw
     steam
+    parallel-launcher
 
     # Rice
     wmenu
