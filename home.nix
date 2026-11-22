@@ -115,6 +115,7 @@ in
       initsc = "cp -rT ~/nixos_dotfiles/templates/supercollider . && direnv allow";
       initts = "cp -rT ~/nixos_dotfiles/templates/typescript/ . && direnv allow";
       initgo = "cp -rT ~/nixos_dotfiles/templates/go/ . && direnv allow";
+      initdotnet = "cp -rT ~/nixos_dotfiles/templates/c#/ . && direnv allow";
       initc = "cp -rT ~/nixos_dotfiles/templates/c/ . && direnv allow && cp ~/nixos_dotfiles/templates/c/.clang-format .";
       initodin = "cp -rT ~/nixos_dotfiles/templates/odin/ . && direnv allow";
       initsbcl = "cp -rT ~/nixos_dotfiles/templates/common-lisp/ . && direnv allow";
