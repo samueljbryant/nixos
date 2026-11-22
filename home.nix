@@ -176,6 +176,7 @@ in
     uxn # May need its own flake...
     jq
     love
+    godot-mono
 
     # niri/mango
     fuzzel
