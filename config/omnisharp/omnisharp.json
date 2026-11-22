@@ -1,0 +1,11 @@
+{
+  "FileOptions": {
+    "SystemExcludeSearchPatterns": [
+      "**/.direnv/**",
+      "**/node_modules/**",
+      "**/bin/**",
+      "**/obj/**",
+      "**/.git/**"
+    ]
+  }
+}

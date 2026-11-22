@@ -310,6 +310,10 @@ in
   # and posting hot-reloads them; no rebuild needed.
   xdg.dataFile."posting/themes".source = create_symlink "${dotfiles}/posting-themes";
 
+  # OmniSharp reads its global config from ~/.omnisharp (not XDG). Excludes
+  # .direnv so it doesn't crawl the nixpkgs source nix-direnv keeps there.
+  home.file.".omnisharp/omnisharp.json".source = create_symlink "${dotfiles}/omnisharp/omnisharp.json";
+
   # ── Secrets (sops-nix) ──────────────────────────────────────────────────────
   # Everything lives encrypted in ./secrets/fbg.yaml, decrypted at activation with
   # the age key at ~/.config/sops/age/keys.txt (dedicated keypair; recipient in
