@@ -105,6 +105,64 @@ return {
       dap.configurations.c = cpp_config
       dap.configurations.cpp = cpp_config
 
+      -- C# via netcoredbg. Resolved from $PATH, provided by nix dev shells
+      -- (see templates/c#/flake.nix).
+      dap.adapters.coreclr = {
+        type = "executable",
+        command = "netcoredbg",
+        args = { "--interpreter=vscode" },
+      }
+
+      local function dotnet_build()
+        local result = vim.fn.system { "dotnet", "build", "-c", "Debug" }
+        if vim.v.shell_error ~= 0 then
+          error("dotnet build failed:\n" .. result)
+        end
+      end
+
+      dap.configurations.cs = {
+        {
+          type = "coreclr",
+          request = "launch",
+          name = "Launch .NET project (dotnet build)",
+          cwd = "${workspaceFolder}",
+          program = function()
+            dotnet_build()
+            -- Assumes AssemblyName == csproj name (the default).
+            local csproj = vim.fn.glob(vim.fn.getcwd() .. "/*.csproj", false, true)[1]
+            if not csproj then
+              error("no .csproj in " .. vim.fn.getcwd())
+            end
+            local name = vim.fn.fnamemodify(csproj, ":t:r")
+            local dll = vim.fn.glob(vim.fn.getcwd() .. "/bin/Debug/*/" .. name .. ".dll", false, true)[1]
+            return dll or vim.fn.input("Path to dll: ", vim.fn.getcwd() .. "/bin/Debug/", "file")
+          end,
+        },
+        {
+          -- Builds the C# assembly, then launches the game through the godot-mono
+          -- binary (home.nix) so breakpoints in game scripts are hit.
+          type = "coreclr",
+          request = "launch",
+          name = "Godot: launch game",
+          cwd = "${workspaceFolder}",
+          program = function()
+            if vim.fn.filereadable(vim.fn.getcwd() .. "/project.godot") == 0 then
+              error("no project.godot in " .. vim.fn.getcwd())
+            end
+            dotnet_build()
+            return vim.fn.exepath "godot-mono"
+          end,
+          args = { "--path", "${workspaceFolder}" },
+        },
+        {
+          -- E.g. a game started from the Godot editor.
+          type = "coreclr",
+          request = "attach",
+          name = "Attach to process",
+          processId = function() return require("dap.utils").pick_process() end,
+        },
+      }
+
       dap.listeners.before.attach.dapui_config = function() dapui.open() end
       dap.listeners.before.launch.dapui_config = function() dapui.open() end
       dap.listeners.before.event_terminated.dapui_config = function() dapui.close() end

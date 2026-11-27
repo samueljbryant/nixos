@@ -1,5 +1,5 @@
 {
-  description = "C# dev shell (dotnet-sdk, omnisharp-roslyn)";
+  description = "C# dev shell (dotnet-sdk, omnisharp-roslyn, netcoredbg)";
 
   inputs = {
     nixpkgs.url = "nixpkgs/nixos-unstable";
@@ -24,6 +24,7 @@
           packages = [
             pkgs.dotnet-sdk
             pkgs.omnisharp-roslyn
+            pkgs.netcoredbg
           ];
           CGO_CFLAGS = "-O2";
         };

@@ -6,7 +6,7 @@
 local M = {}
 
 M.base46 = {
-  theme = "kanagawa-dragon",
+  theme = "vscode_dark",
 
   hl_override = {
     Comment = { italic = true },

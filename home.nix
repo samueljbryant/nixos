@@ -227,10 +227,12 @@ in
 
     # Rice
     wmenu
+    helix
 
   ];
 
   # Notifications
+
   services.mako = {
     enable = true;
     settings = {
@@ -312,7 +314,8 @@ in
 
   # OmniSharp reads its global config from ~/.omnisharp (not XDG). Excludes
   # .direnv so it doesn't crawl the nixpkgs source nix-direnv keeps there.
-  home.file.".omnisharp/omnisharp.json".source = create_symlink "${dotfiles}/omnisharp/omnisharp.json";
+  home.file.".omnisharp/omnisharp.json".source =
+    create_symlink "${dotfiles}/omnisharp/omnisharp.json";
 
   # ── Secrets (sops-nix) ──────────────────────────────────────────────────────
   # Everything lives encrypted in ./secrets/fbg.yaml, decrypted at activation with
