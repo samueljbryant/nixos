@@ -1,0 +1,15 @@
+[[language]]
+name = "lua"
+file-types = ["lua"]
+roots = [".git/"]
+language-servers = ["lua-language-server"]
+
+[[language]]
+name = "python"
+file-types = ["py"]
+roots = ["pyproject.toml", "ruff.toml", ".ruff.toml", ".git"]
+language-servers = ["ruff"]
+
+[language-server.ruff]
+command = "ruff server"
+
