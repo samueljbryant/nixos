@@ -122,6 +122,7 @@ in
       initsbcl = "cp -rT ~/nixos_dotfiles/templates/common-lisp/ . && direnv allow";
       initnasm = "cp -rT ~/nixos_dotfiles/templates/nasm/ . && direnv allow && cp nixos_dotfiles/templates/nasm/.asm-lsp.toml";
       aws_yah_errors = "aws logs tail '/fbg/prod/cs/requests/yahoo' --since 1h 2>&1 | grep -v ' OK ' | bat";
+      initroc = "cp -rT ~/nixos_dotfiles/templates/roc/ . && direnv allow";
     };
     enableCompletion = true;
   };
