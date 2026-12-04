@@ -22,7 +22,7 @@
       {
         devShells.default = pkgs.mkShell {
           packages = [
-            pkgs.dotnet-sdk
+            pkgs.dotnetCorePackages.sdk_10_0
             pkgs.omnisharp-roslyn
             pkgs.netcoredbg
           ];

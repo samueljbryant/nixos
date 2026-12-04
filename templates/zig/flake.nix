@@ -19,17 +19,19 @@
     flake-utils.lib.eachDefaultSystem (
       system:
       let
-        pkgs = import nixpkgs {
-          inherit system;
-          overlays = [ zig-overlay.overlays.default ];
-        };
+        # pkgs = import nixpkgs {
 
-        zig = pkgs.zigpkgs.default;
+        #   inherit system;
+        #   overlays = [ zig-overlay.overlays.default ];
+        # };
+
+        # zig = pkgs.zigpkgs.default;
+        pkgs = import nixpkgs { inherit system; };
       in
       {
         devShells.default = pkgs.mkShell {
           packages = [
-            zig
+            pkgs.zig
             pkgs.zls
             pkgs.lldb # provides lldb-dap, used by nvim-dap (see config/nvim/lua/plugins/dap.lua)
           ];
