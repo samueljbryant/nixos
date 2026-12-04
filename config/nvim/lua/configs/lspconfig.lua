@@ -48,6 +48,14 @@ lspconfig("lem_ls", {
   root_markers = { ".git" },
 })
 
+-- Roc ships its LSP as a subcommand of the `roc` binary (`roc experimental-lsp`),
+-- not as a standalone `roc_language_server`, which is what the default config expects.
+lspconfig("roc_ls", {
+  cmd = { "roc", "experimental-lsp" },
+  filetypes = { "roc" },
+  root_markers = { ".git" },
+})
+
 lspconfig("lua_ls", {
   settings = {
     Lua = {
@@ -120,5 +128,19 @@ lspconfig("eslint", {
   },
 })
 
-vim.lsp.enable(servers)
+-- NvChad's auto signature-help installs a TextChangedI autocmd that calls
+-- vim.lsp.buf.signature_help. For servers that don't implement
+-- textDocument/signatureHelp (e.g. roc_ls) this spams
+-- 'method "textDocument/signatureHelp" is not supported'. Guard the call so it
+-- only fires when an attached client actually supports the method.
+local orig_signature_help = vim.lsp.buf.signature_help
+vim.lsp.buf.signature_help = function(...)
+  local bufnr = vim.api.nvim_get_current_buf()
+  for _, client in ipairs(vim.lsp.get_clients({ bufnr = bufnr })) do
+    if client:supports_method("textDocument/signatureHelp") then
+      return orig_signature_help(...)
+    end
+  end
+end
+
 vim.lsp.enable(servers)

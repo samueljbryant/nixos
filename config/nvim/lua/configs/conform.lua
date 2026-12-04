@@ -13,9 +13,17 @@ local options = {
     go = { "goimports", "gofmt" },
     cs = { "csharpier" },
     ada = { "gnatformat" },
+    roc = { "roc" },
   },
 
   formatters = {
+    -- conform's built-in roc formatter uses `roc format --stdin --stdout`,
+    -- which this Roc build doesn't have; it's `roc fmt --stdin` (writes stdout).
+    roc = {
+      command = "roc",
+      args = { "fmt", "--stdin" },
+      stdin = true,
+    },
     -- Installed via alire (`alr install gnatformat`); see templates/ada.
     gnatformat = {
       command = "gnatformat",
