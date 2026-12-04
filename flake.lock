@@ -108,11 +108,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794963576,
-        "narHash": "sha256-+CPrP74GDJ63f7bgEFC9Av4hbxc7K9WUNv1ZVRifRe8=",
+        "lastModified": 1796401240,
+        "narHash": "sha256-glxniXYcE4w6t5i0SSfl2iRT1iNcT6n4J52KEZayFDA=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2b13c9cb3aa20653e6f8ee0b7f8331a53ea9b0a9",
+        "rev": "d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c",
         "type": "github"
       },
       "original": {
@@ -131,11 +131,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1795226836,
-        "narHash": "sha256-anAD9GCFHjjshBegLvc6ZpZtW85rOoozkSdXKLZLqcg=",
+        "lastModified": 1796385064,
+        "narHash": "sha256-yXw79lh8No8DImm+JzLxIIaobuY4+K8BZUI1oYU32FE=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "3768ef5bd32e006df4e7e1ffa3cc1a355b98e0d4",
+        "rev": "8f47a4075ed90d80579129486babbf10acf7319c",
         "type": "github"
       },
       "original": {
@@ -151,11 +151,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793751277,
-        "narHash": "sha256-Nod3JUwnQ3zWRIjNf05xa5OAgBCOQbgBRyPS2mbIk4A=",
+        "lastModified": 1796211069,
+        "narHash": "sha256-FOMZbBW7gHSUJwADW4FS/5x7nCRCeAKuMfCZZBb9Wtw=",
         "owner": "mangowm",
         "repo": "mangobar",
-        "rev": "2b79fcb956cce8d80c0ece997e0e2aa2b02b71c1",
+        "rev": "56b5468b1115eda2b9549d2fcec6a81c82359d74",
         "type": "github"
       },
       "original": {
@@ -222,11 +222,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795085501,
-        "narHash": "sha256-kqy60mdSH4GQAv3kzSeefteaiCv9arf3P+auosZrpo0=",
-        "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+        "lastModified": 1796087880,
+        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1124497.0bb8272318b4/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -291,11 +291,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794866654,
-        "narHash": "sha256-Y28AMB8lyKjASdJ0BVsR2AqR1cUsVuo8RVVpzHoECho=",
+        "lastModified": 1796303628,
+        "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "7c637afdccdf9bcf35c4a2d67b58a77c1fd843a4",
+        "rev": "d797e27c9d03344ffafabb8552549441517b04df",
         "type": "github"
       },
       "original": {
